@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{4ebbe0ba-4884-4901-b6af-6df0ecfe22d6}</ProjectGuid>
+    <RootNamespace>Engine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Engine</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <EnableUnitySupport>true</EnableUnitySupport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <EnableUnitySupport>true</EnableUnitySupport>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>
+      </AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>
+      </AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <MinFilesInUnityFile>8</MinFilesInUnityFile>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalManifestDependencies>%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+    </Link>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+    <FxCompile />
+    <FxCompile />
+    <FxCompile />
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(OutputsDir)%(Filename).cso</ObjectFileOutput>
+      <AdditionalIncludeDirectories>$(ShaderSourcesDir)</AdditionalIncludeDirectories>
+      <ShaderType>Vertex</ShaderType>
+      <EntryPointName>VS</EntryPointName>
+    </FxCompile>
+    <Manifest />
+    <Manifest>
+      <AdditionalManifestFiles>$(VeritasDir)70. OmniEngine/70. Engine/app.manifest</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <MinFilesInUnityFile>8</MinFilesInUnityFile>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <DebugInformationFormat>None</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <AdditionalManifestDependencies>%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+    </Link>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+    <FxCompile />
+    <FxCompile />
+    <FxCompile />
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(OutputsDir)%(Filename).cso</ObjectFileOutput>
+      <AdditionalIncludeDirectories>$(ShaderSourcesDir)</AdditionalIncludeDirectories>
+      <ShaderType>Vertex</ShaderType>
+      <EntryPointName>VS</EntryPointName>
+    </FxCompile>
+    <Manifest />
+    <Manifest>
+      <AdditionalManifestFiles>$(VeritasDir)70. OmniEngine/70. Engine/app.manifest</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="70. Sources\30. Systems\UI_\ReflectionUI.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Datas_\Datas.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Enums.h" />
+    <ClInclude Include="70. Sources\40. Transform\TransformData.h" />
+    <ClInclude Include="70. Sources\42. UIs\Assets_\Assets.h" />
+    <ClInclude Include="70. Sources\44. Mathematics\Matrix.h" />
+    <ClInclude Include="70. Sources\44. Mathematics\Quaternion.h" />
+    <ClInclude Include="70. Sources\45. Basics\Enums.h" />
+    <ClInclude Include="70. Sources\45. Basics\Types.h" />
+    <ClInclude Include="70. Sources\25. Objects\35. Resources_\Animation_\Animation.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Animator_\Animator.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\BaseResource.h" />
+    <ClInclude Include="70. Sources\45. Basics\20. Advenceds_\Functions.h" />
+    <ClInclude Include="70. Sources\45. Basics\Defines.h" />
+    <ClInclude Include="70. Sources\45. Basics\20. Advenceds_\Variables.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\RasterizerState_\RasterizerState.h" />
+    <ClInclude Include="70. Sources\Environments\90. Platforms_\Graphics_\DirectX11Environment.h" />
+    <ClInclude Include="70. Sources\Environments\95. Basic_\BasicEnvironment.h" />
+    <ClInclude Include="70. Sources\Environments\Environment.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\BlendState_\BlendState.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Camera_\Camera.h" />
+    <ClInclude Include="70. Sources\42. UIs\Logs_\CConsole.h" />
+    <ClInclude Include="70. Sources\30. Systems\Rendering_\CFlowBufferManager.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Colliders_\Circle_\CircleCollider.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\MonoBehacviour_\CMonobehavior.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Colliders_\Collider.h" />
+    <ClInclude Include="70. Sources\30. Systems\Collision_\CollisionManager.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Component.h" />
+    <ClInclude Include="70. Sources\99. InCompleteds\ComponentHelper.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Constants_\ConstantBuffer.h" />
+    <ClInclude Include="70. Sources\13. Main\70. Runner\Runner.h" />
+    <ClInclude Include="70. Sources\16. Client\Enemy.h" />
+    <ClInclude Include="70. Sources\16. Client\EnemyDeadFiniteState.h" />
+    <ClInclude Include="70. Sources\16. Client\EnemyIdleFiniteState.h" />
+    <ClInclude Include="70. Sources\16. Client\EnemySpawner.h" />
+    <ClInclude Include="70. Sources\16. Client\EnemyWalkFiniteState.h" />
+    <ClInclude Include="70. Sources\Environments\90. Platforms_\OSs_\WinEnvironment.h" />
+    <ClInclude Include="80. Externals\Clients_\ClientCreate.h" />
+    <ClInclude Include="80. Externals\Engines_\Engine.h" />
+    <ClInclude Include="70. Sources\25. Objects\EngineObject.h" />
+    <ClInclude Include="70. Sources\25. Objects\35. Resources_\EngineResource.h" />
+    <ClInclude Include="70. Sources\30. Systems\Event_\EventManager.h" />
+    <ClInclude Include="70. Sources\16. Client\FiniteState.h" />
+    <ClInclude Include="70. Sources\16. Client\FiniteStateMachine.h" />
+    <ClInclude Include="70. Sources\25. Objects\25. Actor_\GameObject.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Geometry_\Geometry.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Geometry_\GeometryHelper.h" />
+    <ClInclude Include="70. Sources\30. Systems\Rendering_\RenderingSystem.h" />
+    <ClInclude Include="70. Sources\99. InCompleteds\HashHelper.h" />
+    <ClInclude Include="70. Sources\25. Objects\20. Level_\10. Window\Hierarchy.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Index_\IndexBuffer.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\InputLayout_\InputLayout.h" />
+    <ClInclude Include="70. Sources\42. UIs\Details_\Inspector.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Instancing_\InstancingBuffer.h" />
+    <ClInclude Include="70. Sources\25. Objects\35. Resources_\Material_\Material.h" />
+    <ClInclude Include="70. Sources\25. Objects\35. Resources_\Mesh_\Mesh.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Pixel_\PixelShader.h" />
+    <ClInclude Include="70. Sources\16. Client\Player.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerAttackArea.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerAttackFiniteState.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerIdleState.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerJumpState.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerSkillFiniteStaet.h" />
+    <ClInclude Include="70. Sources\16. Client\PlayerWalkState.h" />
+    <ClInclude Include="70. Sources\16. Client\PlaySceneUI.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Colliders_\Ractangle_\RactangleCollider.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Renderer_\Renderer.h" />
+    <ClInclude Include="80. Externals\Engines_\Resource.h" />
+    <ClInclude Include="70. Sources\30. Systems\Resource_\ResourceManager.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Rigidbody_\Rigidbody.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\SamplerState_\SamplerState.h" />
+    <ClInclude Include="70. Sources\25. Objects\20. Level_\Scene.h" />
+    <ClInclude Include="70. Sources\25. Objects\20. Level_\30. Camera\SceneCamera.h" />
+    <ClInclude Include="70. Sources\25. Objects\20. Level_\20. Manager\SceneManager.h" />
+    <ClInclude Include="70. Sources\16. Client\SceneUI.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Shader.h" />
+    <ClInclude Include="70. Sources\25. Objects\35. Resources_\ShaderBundle_\ShaderBundle.h" />
+    <ClInclude Include="70. Sources\35. Lows\Audios_\Sound.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Sounder_\Sounder.h" />
+    <ClInclude Include="70. Sources\30. Systems\Sound_\SoundManager.h" />
+    <ClInclude Include="70. Sources\16. Client\StartSceneUI.h" />
+    <ClInclude Include="80. Externals\Engines_\targetver.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Texture_\Texture.h" />
+    <ClInclude Include="70. Sources\25. Objects\30. Components_\Transform_\Transform.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Vertex_\VertexBuffer.h" />
+    <ClInclude Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Vertex_\VertexShader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="70. Sources\13. Main\Main.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\35. Resources_\Animation_\Animation.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Animator_\Animator.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\BaseResource.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\BlendState_\BlendState.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Camera_\Camera.cpp" />
+    <ClCompile Include="70. Sources\42. UIs\Assets_\Assets.cpp" />
+    <ClCompile Include="70. Sources\42. UIs\Logs_\CConsole.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Rendering_\CFlowBufferManager.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Colliders_\Circle_\CircleCollider.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\MonoBehacviour_\CMonobehavior.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Colliders_\Collider.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Collision_\CollisionManager.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Component.cpp" />
+    <ClCompile Include="70. Sources\99. InCompleteds\ComponentHelper.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Constants_\ConstantBuffer.cpp" />
+    <ClCompile Include="70. Sources\13. Main\70. Runner\Runner.cpp" />
+    <ClCompile Include="70. Sources\16. Client\Enemy.cpp" />
+    <ClCompile Include="70. Sources\16. Client\EnemyDeadFiniteState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\EnemyIdleFiniteState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\EnemySpawner.cpp" />
+    <ClCompile Include="70. Sources\16. Client\EnemyWalkFiniteState.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\EngineObject.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\35. Resources_\EngineResource.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Event_\EventManager.cpp" />
+    <ClCompile Include="70. Sources\16. Client\FiniteState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\FiniteStateMachine.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\25. Actor_\GameObject.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Geometry_\Geometry.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Geometry_\GeometryHelper.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Rendering_\20. Platform\DirectX11GraphicsSystem.cpp" />
+    <ClCompile Include="70. Sources\99. InCompleteds\HashHelper.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\20. Level_\10. Window\Hierarchy.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Index_\IndexBuffer.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\InputLayout_\InputLayout.cpp" />
+    <ClCompile Include="70. Sources\42. UIs\Details_\Inspector.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Instancing_\InstancingBuffer.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\35. Resources_\Material_\Material.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\35. Resources_\Mesh_\Mesh.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Pixel_\PixelShader.cpp" />
+    <ClCompile Include="70. Sources\16. Client\Player.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerAttackArea.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerAttackFiniteState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerIdleState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerJumpState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerSkillFiniteStaet.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlayerWalkState.cpp" />
+    <ClCompile Include="70. Sources\16. Client\PlaySceneUI.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Colliders_\Ractangle_\RactangleCollider.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\RasterizerState_\RasterizerState.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Renderer_\Renderer.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Resource_\ResourceManager.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Rigidbody_\Rigidbody.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\SamplerState_\SamplerState.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\20. Level_\Scene.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\20. Level_\30. Camera\SceneCamera.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\20. Level_\20. Manager\SceneManager.cpp" />
+    <ClCompile Include="70. Sources\16. Client\SceneUI.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Shader.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\35. Resources_\ShaderBundle_\ShaderBundle.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Audios_\Sound.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Sounder_\Sounder.cpp" />
+    <ClCompile Include="70. Sources\30. Systems\Sound_\SoundManager.cpp" />
+    <ClCompile Include="70. Sources\16. Client\StartSceneUI.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Texture_\Texture.cpp" />
+    <ClCompile Include="70. Sources\25. Objects\30. Components_\Transform_\Transform.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Buffers_\Vertex_\VertexBuffer.cpp" />
+    <ClCompile Include="70. Sources\35. Lows\Graphics_\20. Resources_\Shaders_\Vertex_\VertexShader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="80. Externals\Engines_\Icon.ico" />
+    <Image Include="80. Externals\Engines_\Icon.png" />
+    <Image Include="80. Externals\Engines_\Icon1024.ico" />
+    <Image Include="80. Externals\Engines_\Icon256.ico" />
+    <Image Include="80. Externals\Engines_\Icon64.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="80. Externals\Engines_\Engine.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="80. Externals\Engines_\Engine.aps" />
+    <None Include="80. Externals\Engines_\ico1.bin" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shaders_\Global.hlsl">
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </EntryPointName>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </EntryPointName>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </FxCompile>
+    <FxCompile Include="Shaders_\Standard.hlsl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

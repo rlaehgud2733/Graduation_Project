@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{9410edc9-bfb3-46c1-8f41-61bece3b56d8}</ProjectGuid>
+    <RootNamespace>Basic</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>90. Foundation_</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <EnableUnitySupport>true</EnableUnitySupport>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="70. Sources\15. Main\Main.cpp" />
+    <ClCompile Include="70. Sources\20. Serialization\20. DataTree\50. _\DataTree.cpp" />
+    <ClCompile Include="70. Sources\20. Serialization\20. DataTree\90. Externals\TinyXML2_\tinyxml2.cpp" />
+    <ClCompile Include="70. Sources\20. UI\40. Manager\50. _\20. Implementation\UIManager_ImGUI.cpp" />
+    <ClCompile Include="70. Sources\20. UI\50. _\20. Implementation\UI_ImGUI.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_draw.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_impl_dx11.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_impl_win32.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_stdlib.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_tables.cpp" />
+    <ClCompile Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_widgets.cpp" />
+    <ClCompile Include="70. Sources\50. Math\90. Externals\SimpleMath_\SimpleMath.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="70. Sources\20. Serialization\20. DataTree\50. _\DataTree.h" />
+    <ClInclude Include="70. Sources\20. Serialization\20. DataTree\90. Externals\TinyXML2_\tinyxml2.h" />
+    <ClInclude Include="70. Sources\20. UI\00. Public\Public.h" />
+    <ClInclude Include="70. Sources\20. UI\40. Manager\50. _\UIManager.h" />
+    <ClInclude Include="70. Sources\20. UI\40. Manager\90. Environment\UIEnvironment.h" />
+    <ClInclude Include="70. Sources\20. UI\50. _\UI.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_impl_dx11.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_impl_win32.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_internal.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imgui_stdlib.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imstb_rectpack.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imstb_textedit.h" />
+    <ClInclude Include="70. Sources\20. UI\90. Externals\ImGUI_\imstb_truetype.h" />
+    <ClInclude Include="70. Sources\20. UI\95. Basics\Basics.h" />
+    <ClInclude Include="70. Sources\50. Containers\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\Deque.h" />
+    <ClInclude Include="70. Sources\50. Tuples\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Tuples\50. _s\Pair.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\Array.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\ArrayList.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\HashMap.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\HashSet.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\LinkedList.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\Queue.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\50. _s\Stack.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. DataStructure_s\90. Environment\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\50. _s\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\50. _s\20. Advenceds\_s.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\50. _s\90. Basics\_s.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\50. _s\20. Advenceds\90. _s_Platform\_s_Win.h" />
+    <ClInclude Include="70. Sources\50. Containers\50. String_s\90. Environment\_.h" />
+    <ClInclude Include="70. Sources\50. Containers\80. Basics\_s.h" />
+    <ClInclude Include="70. Sources\50. Containers\90. Environment\_.h" />
+    <ClInclude Include="70. Sources\50. Math\10. All\_.h" />
+    <ClInclude Include="70. Sources\50. Math\50. Vectors\Vector2.h" />
+    <ClInclude Include="70. Sources\50. Math\50. Vectors\Vector3.h" />
+    <ClInclude Include="70. Sources\50. Math\50. Vectors\Vector4.h" />
+    <ClInclude Include="70. Sources\50. Math\70. Basics\_s.h" />
+    <ClInclude Include="70. Sources\50. Math\80. Environment\_.h" />
+    <ClInclude Include="70. Sources\50. Math\90. Externals\SimpleMath_\SimpleMath.h" />
+    <ClInclude Include="70. Sources\50. Tuples\90. Environment\_.h" />
+    <ClInclude Include="70. Sources\60. Allocation\_.h" />
+    <ClInclude Include="70. Sources\60. Comparation\_.h" />
+    <ClInclude Include="70. Sources\80. Assertion\_.h" />
+    <ClInclude Include="70. Sources\60. Verification\_.h" />
+    <ClInclude Include="70. Sources\60. Hash\_.h" />
+    <ClInclude Include="70. Sources\70. Primitives\_s.h" />
+    <ClInclude Include="70. Sources\90. Environment\_.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="70. Sources\50. Math\90. Externals\SimpleMath_\SimpleMath.inl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

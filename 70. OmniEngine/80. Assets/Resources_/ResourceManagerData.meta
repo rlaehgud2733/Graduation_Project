@@ -1,0 +1,12 @@
+<ResourceManager>
+    <Material Key="Player" Shader="Animation2D" Texture="Player" DoInstancing="0"/>
+    <Material Key="Standard" Shader="Standard" Texture="FirstTexture" DoInstancing="0"/>
+    <Material Key="RactangleCollider" Shader="Standard" Texture="EmptyRactangle" DoInstancing="0"/>
+    <Material Key="Veigar" Shader="Standard" Texture="Veigar" DoInstancing="0"/>
+    <Material Key="Title" Shader="Standard" Texture="Title" DoInstancing="0"/>
+    <Material Key="PlayerSkillEffect" Shader="Animation2D" Texture="PlayerSkillEffect" DoInstancing="0"/>
+    <Material Key="Octopus" Shader="Animation2D" Texture="Octopus" DoInstancing="0"/>
+    <Material Key="TEST" Shader="Standard" Texture="Veigar" DoInstancing="0"/>
+    <Material Key="BackGround" Shader="Standard" Texture="FallCaution" DoInstancing="0"/>
+    <Material Key="Fullcaution" Shader="Standard" Texture="FallCaution" DoInstancing="0"/>
+</ResourceManager>

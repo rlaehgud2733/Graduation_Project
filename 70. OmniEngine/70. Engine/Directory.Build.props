@@ -1,0 +1,66 @@
+<Project>
+    <!-- Property -->
+	<PropertyGroup>
+		<ParentDir>$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))</ParentDir>
+	</PropertyGroup>
+
+
+    <!-- Import -->
+	<Import Project="$(ParentDir)" Condition="Exists('$(ParentDir)')" />
+
+
+    <!-- Definition -->
+	<ItemDefinitionGroup>
+        <Link>
+            <!-- Directory -->
+            <AdditionalLibraryDirectories>
+				%(AdditionalLibraryDirectories);
+				$(FoundationOutputsDir);
+				$(StringInterningOutputsDir);
+				$(SmartPtrsOutputsDir);
+				$(ReflectionOutputsDir);
+				$(PlatformOutputsDir);
+				$(TimeOutputsDir);
+				$(InputOutputsDir);
+				$(GraphicsOutputsDir);
+			</AdditionalLibraryDirectories>
+
+
+            <!-- Library -->
+            <AdditionalDependencies>
+				%(AdditionalDependencies);
+				Foundation.lib;
+				StringInterning.lib;
+				SmartPtrs.lib;
+				Reflection.lib;
+				Platform.lib;
+				Time.lib;
+				Input.lib;
+				Graphics.lib;
+			</AdditionalDependencies>
+        </Link>
+	</ItemDefinitionGroup>
+
+
+    <!-- Event -->
+    <Target Name="CopyRuntimeDlls" AfterTargets="Build">
+		<Copy
+			SourceFiles=
+			"$(StringInterningDllPath);
+			 $(SmartPtrsDllPath);
+			 $(ReflectionDllPath);
+			 $(PlatformDllPath);
+			 $(TimeDllPath);
+			 $(InputDllPath);
+			 $(GraphicsDllPath)"
+			DestinationFiles=
+			"$(TargetDir)StringInterning.dll;
+			 $(TargetDir)SmartPtrs.dll;
+			 $(TargetDir)Reflection.dll;
+			 $(TargetDir)Platform.dll;
+			 $(TargetDir)Time.dll;
+			 $(TargetDir)Input.dll;
+			 $(TargetDir)Graphics.dll"
+			SkipUnchangedFiles="true" />
+    </Target>
+</Project>

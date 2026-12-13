@@ -1,0 +1,256 @@
+<SceneManager CurrentScene="PlayScene0">
+    <StartScene Name="StartScene">
+        <StartScene Name="StartScene">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="0.5" Y="0.5" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Title"/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="Title" Play="1"/>
+        </StartScene>
+    </StartScene>
+    <PlayScene0 Name="PlayScene0">
+        <PlayScene Name="PlayScene">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="50" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1.7" Y="1.7" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Fullcaution"/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="BackGround" Play="1"/>
+        </PlayScene>
+        <Player Name="Player">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="85.531403" Y="141.425" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="0.5" Y="0.5" Z="0.69999999"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Player"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="3" Animation0="PlayerIdle" Animation1="PlayerWalk" Animation2="PlayerJump" Animation3="PlayerAttack" Animation4="PlayerSkill" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="PlayerJump" Play="-1"/>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="1" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="117" Y="217.5"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+            <Veritas::OmniEngine::Engine::Rigidbody/>
+            <Veritas::OmniEngine::Engine::Player/>
+        </Player>
+        <Ground1 Name="Ground1">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="-258.39999" Y="54.599998"/>
+                <Size X="1170" Y="64.900002"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground1>
+        <Ground2 Name="Ground2">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="179.8" Y="-397.5"/>
+                <Size X="2074.5" Y="60.200001"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground2>
+        <Ground3 Name="Ground3">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="208.89999" Y="-208.8"/>
+                <Size X="203.89999" Y="6.6999998"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground3>
+        <Ground4 Name="Ground4">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0.19999695" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="339.39999" Y="-170.10001"/>
+                <Size X="68.300003" Y="65.099998"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground4>
+        <Ground5 Name="Ground5">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="410" Y="-105.2"/>
+                <Size X="70" Y="70"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground5>
+        <Ground6 Name="Ground6">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="483.29999" Y="-34.200001"/>
+                <Size X="70" Y="69.900002"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground6>
+        <Ground7 Name="Ground7">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0.69999695" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="79" Y="-218.39999"/>
+                <Size X="62.599998" Y="8.5"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground7>
+        <Ground8 Name="Ground8">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="0">
+                <Center X="837.70001" Y="45"/>
+                <Size X="641.40002" Y="84.300003"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground8>
+        <Enemy1 Name="Enemy1">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="705.97675" Y="-304.89999" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="2.5" Y="2.5" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Octopus"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="0" Animation0="Octopus" Animation1="OctopusDead" Animation2="" Animation3="" Animation4="" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="MonsterDie" Play="0"/>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="1" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="50" Y="50"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+            <Veritas::OmniEngine::Engine::Rigidbody/>
+            <Veritas::OmniEngine::Engine::Enemy/>
+        </Enemy1>
+        <Enemy2 Name="Enemy2">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="2500" Y="87.5" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="2.5" Y="2.5" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Octopus"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="1" Animation0="Octopus" Animation1="OctopusDead" Animation2="" Animation3="" Animation4="" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="MonsterDie" Play="0"/>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="1" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="50" Y="50"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+            <Veritas::OmniEngine::Engine::Rigidbody/>
+            <Veritas::OmniEngine::Engine::Enemy/>
+        </Enemy2>
+        <Enemy3 Name="Enemy3">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="633.86664" Y="-304.89999" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="2.5" Y="2.5" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Octopus"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="0" Animation0="Octopus" Animation1="OctopusDead" Animation2="" Animation3="" Animation4="" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="MonsterDie" Play="0"/>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="1" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="50" Y="50"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+            <Veritas::OmniEngine::Engine::Rigidbody/>
+            <Veritas::OmniEngine::Engine::Enemy/>
+        </Enemy3>
+        <Enemy4 Name="Enemy4">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="644.94043" Y="-304.89999" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="2.5" Y="2.5" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="Octopus"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="0" Animation0="Octopus" Animation1="OctopusDead" Animation2="" Animation3="" Animation4="" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="MonsterDie" Play="0"/>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="1" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="50" Y="50"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+            <Veritas::OmniEngine::Engine::Rigidbody/>
+            <Veritas::OmniEngine::Engine::Enemy/>
+        </Enemy4>
+        <PlayerAttackArea Name="PlayerAttackArea">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="35.531403" Y="141.425" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="PlayerAttack" Play="-1"/>
+            <Veritas::OmniEngine::Engine::PlayerAttackArea IsGround="0" Visible="0">
+                <Center X="0" Y="0"/>
+                <Size X="250" Y="200"/>
+            </Veritas::OmniEngine::Engine::PlayerAttackArea>
+        </PlayerAttackArea>
+        <Ground9 Name="Ground9">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="218" Y="243.60001" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="1">
+                <Center X="0" Y="0"/>
+                <Size X="200" Y="10"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground9>
+        <EnemySpawner Name="EnemySpawner">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::EnemySpawner/>
+        </EnemySpawner>
+        <Ground_Dead Name="Ground_Dead">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="2500" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::RactangleCollider IsGround="0" Visible="1">
+                <Center X="0" Y="0"/>
+                <Size X="500" Y="50"/>
+            </Veritas::OmniEngine::Engine::RactangleCollider>
+        </Ground_Dead>
+        <PlayerSkillArea Name="PlayerSkillArea">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="2500" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="2" Y="2" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Renderer MeshName="Quad" MaterialName="PlayerSkillEffect"/>
+            <Veritas::OmniEngine::Engine::Animator CurrentAnimation="0" Animation0="PlayerSkillEffect" Animation1="" Animation2="" Animation3="" Animation4="" Animation5="" Animation6=""/>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="PlayerSkillSound" Play="-1"/>
+            <Veritas::OmniEngine::Engine::PlayerAttackArea IsGround="0" Visible="0">
+                <Center X="0" Y="100"/>
+                <Size X="450" Y="150"/>
+            </Veritas::OmniEngine::Engine::PlayerAttackArea>
+        </PlayerSkillArea>
+        <HitSound Name="HitSound">
+            <Veritas::OmniEngine::Engine::Transform>
+                <LocalPosition X="0" Y="0" Z="0"/>
+                <LocalRotation X="0" Y="0" Z="0"/>
+                <LocalScale X="1" Y="1" Z="1"/>
+            </Veritas::OmniEngine::Engine::Transform>
+            <Veritas::OmniEngine::Engine::Sounder SoundName="PlayerSkillHitSound" Play="-1"/>
+        </HitSound>
+    </PlayScene0>
+</SceneManager>

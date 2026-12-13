@@ -1,0 +1,21 @@
+<Project>
+    <!-- PROPERTIES -->
+	<PropertyGroup>
+		<ParentDir>$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))</ParentDir>
+	</PropertyGroup>
+
+
+    <!-- IMPORTS -->
+	<Import Project="$(ParentDir)" Condition="Exists('$(ParentDir)')" />
+
+
+    <!-- DEFINITIONS -->
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<PreprocessorDefinitions>
+				%(PreprocessorDefinitions);
+				STRING_INTERNING_EXPORTS;
+			</PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+</Project>

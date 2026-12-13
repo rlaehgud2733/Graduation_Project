@@ -1,0 +1,52 @@
+<Project>
+    <!-- PROPERTIES -->
+	<PropertyGroup>
+		<ParentDir>$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))</ParentDir>
+	</PropertyGroup>
+
+
+    <!-- IMPORTS -->
+	<Import Project="$(ParentDir)" Condition="Exists('$(ParentDir)')" />
+
+
+    <!-- DEFINITIONS -->
+	<ItemDefinitionGroup>
+		<!-- COMPILES -->
+		<ClCompile>
+			<PreprocessorDefinitions>
+				%(PreprocessorDefinitions);
+				PLATFORM_EXPORTS;
+			</PreprocessorDefinitions>
+		</ClCompile>
+
+		
+		<!-- LINKS -->
+		<Link>
+			<!-- DIRECTORIES -->
+			<AdditionalLibraryDirectories>
+				%(AdditionalLibraryDirectories);
+				$(StringInterningOutputsDir);
+				$(SmartPtrsOutputsDir);
+			</AdditionalLibraryDirectories>
+
+
+			<!-- LIBRARIES -->
+			<AdditionalDependencies>
+				%(AdditionalDependencies);
+				StringInterning.lib;
+				SmartPtrs.lib;
+			</AdditionalDependencies>
+		</Link>
+	</ItemDefinitionGroup>
+
+
+	<!-- EVENTS -->
+	<Target Name="CopyRuntimeDlls" AfterTargets="Build">
+		<Copy
+			SourceFiles=
+			"$(SmartPtrsDllPath);"
+			DestinationFiles=
+			"$(TargetDir)SmartPtrs.dll;"
+			SkipUnchangedFiles="true" />
+	</Target>
+</Project>

@@ -1,0 +1,51 @@
+Skill0
+Offset: 0. 0
+Size: 323, 114
+
+Skill1
+Offset: 350. 0
+Size: 413, 280
+
+Skill2
+Offset: 800. 0
+Size: 477, 280
+
+Skill3
+Offset: 1300. 0
+Size: 477, 437
+
+Skill4
+Offset: 1800. 0
+Size: 477, 292
+
+Skill5
+Offset: 0. 300
+Size: 510, 294
+
+Skill6
+Offset: 500. 300
+Size: 497, 295
+
+Skill6
+Offset: 1050. 300
+Size: 479, 296
+
+Skill7
+Offset: 1600. 300
+Size: 468, 216
+
+Skill8
+Offset: 0. 600
+Size: 452, 201
+
+Skill8
+Offset: 500. 600
+Size: 457, 197
+
+Skill8
+Offset: 1050. 600
+Size: 456, 199
+
+Skill9
+Offset: 1550. 600
+Size: 417, 182

@@ -1,0 +1,57 @@
+애니메이션
+
+Stand0
+Offset 0, 30
+Size 274, 274
+
+Stand1
+Offset 350, 30
+Size 280, 274
+
+Stand2
+Offset 700, 30
+Size 284, 274
+
+Walk0
+Offset 0, 350
+Size 276, 235
+
+Walk1
+Offset 350, 350
+Size 188, 263
+
+Walk2
+Offset 700, 350
+Size 274, 235
+
+Walk3
+Offset 1050, 350
+Size 290, 231
+
+Jump
+Offset 0, 700
+Size 732, 549
+
+Stab0
+Offset 750, 700
+Size 469, 261
+
+Stab1
+Offset 1250, 700
+Size 693, 512
+
+SpinOf0
+Offset 0, 1200
+Size 624, 635
+
+SpinOf1
+Offset 1425, 0
+Size 541, 647
+
+SpinOf2
+Offset 750, 1000
+Size 569, 6410
+
+SpinOf3
+Offset 1150, 1100
+Size 884, 990

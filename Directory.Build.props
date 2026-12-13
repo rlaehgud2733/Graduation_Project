@@ -1,0 +1,127 @@
+<Project>
+	<!-- Property -->
+    <!-- Global -->
+	<PropertyGroup>
+		<!-- Veritas -->
+		<VeritasDir>$([System.String]::Copy('$(MSBuildThisFileDirectory)').Replace('\','/'))</VeritasDir>
+		<ModulesDir>$(VeritasDir)90. Modules/</ModulesDir>
+
+		<!-- Config -->
+		<Config>$(Configuration)</Config>
+		<ConfigFolderName>$(Config)s_</ConfigFolderName>
+        <EnableUnitySupport>true</EnableUnitySupport>
+
+		<!-- Current -->
+		<CurrentDir>$([System.String]::Copy('$(MSBuildProjectDirectory)').Replace('\','/'))/</CurrentDir>
+		<TargetName>$(MSBuildProjectName)</TargetName>
+		<SourcesDir>$(CurrentDir)70. Sources/</SourcesDir>
+		<IntDir>$(CurrentDir)70. Intermediates/$(ConfigFolderName)/</IntDir>
+		
+		<!-- Outputs -->
+		<OutputsDirLast>70. Outputs/$(ConfigFolderName)/</OutputsDirLast>
+		<OutDir>$(CurrentDir)$(OutputsDirLast)</OutDir>
+
+		<!-- Foundation -->
+		<FoundationDir>$(ModulesDir)90. Foundation_/</FoundationDir>
+		<FoundationOutputsDir>$(FoundationDir)$(OutputsDirLast)</FoundationOutputsDir>
+
+		<!-- String Interning -->
+		<StringInterningDir>$(ModulesDir)80. StringInterning_/</StringInterningDir>
+		<StringInterningOutputsDir>$(StringInterningDir)$(OutputsDirLast)</StringInterningOutputsDir>
+		<StringInterningDllPath>$(StringInterningOutputsDir)StringInterning.dll</StringInterningDllPath>
+		
+		<!-- Smart Ptrs -->
+		<SmartPtrsDir>$(ModulesDir)80. SmartPtrs_/</SmartPtrsDir>
+		<SmartPtrsOutputsDir>$(SmartPtrsDir)$(OutputsDirLast)</SmartPtrsOutputsDir>
+		<SmartPtrsDllPath>$(SmartPtrsOutputsDir)SmartPtrs.dll</SmartPtrsDllPath>
+
+		<!-- Reflection -->
+		<ReflectionDir>$(ModulesDir)70. Reflection_/</ReflectionDir>
+		<ReflectionOutputsDir>$(ReflectionDir)$(OutputsDirLast)</ReflectionOutputsDir>
+		<ReflectionDllPath>$(ReflectionOutputsDir)Reflection.dll</ReflectionDllPath>
+
+		<!-- Platform -->
+		<PlatformDir>$(ModulesDir)60. Platform_/</PlatformDir>
+		<PlatformOutputsDir>$(PlatformDir)$(OutputsDirLast)</PlatformOutputsDir>
+		<PlatformDllPath>$(PlatformOutputsDir)Platform.dll</PlatformDllPath>
+
+		<!-- Time -->
+		<TimeDir>$(ModulesDir)50. Time_/</TimeDir>
+		<TimeOutputsDir>$(TimeDir)$(OutputsDirLast)</TimeOutputsDir>
+		<TimeDllPath>$(TimeOutputsDir)Time.dll</TimeDllPath>
+
+		<!-- Input -->
+		<InputDir>$(ModulesDir)50. Input_/</InputDir>
+		<InputOutputsDir>$(InputDir)$(OutputsDirLast)</InputOutputsDir>
+		<InputDllPath>$(InputOutputsDir)Input.dll</InputDllPath>
+		
+		<!-- Graphics -->
+		<GraphicsDir>$(ModulesDir)50. Graphics_/</GraphicsDir>
+		<GraphicsOutputsDir>$(GraphicsDir)$(OutputsDirLast)</GraphicsOutputsDir>
+		<GraphicsDllPath>$(GraphicsOutputsDir)Graphics.dll</GraphicsDllPath>
+	</PropertyGroup>
+
+    <!-- Debug -->
+    <PropertyGroup Condition="'$(Config)' == 'Debug'">
+        <IsDebug>true</IsDebug>
+    </PropertyGroup>
+    
+    <!-- Windows -->
+    <PropertyGroup Condition="'$(Platform)' == 'Win32' or '$(Platform)' == 'x64' or '$(Platform)' == 'ARM64'">
+        <IsWin>true</IsWin>
+        <CharacterSet>MultiByte</CharacterSet>
+    </PropertyGroup>
+    
+    
+	<!-- Definition -->
+	<!-- Global -->
+	<ItemDefinitionGroup>
+		<ClCompile>
+            <!-- Project -->
+            <LanguageStandard>stdcpp20</LanguageStandard>
+			<PrecompiledHeader>NotUsing</PrecompiledHeader>
+			<UnityFilesDirectory>$(SourcesDir)10. Unities_/</UnityFilesDirectory>
+			
+			<!-- Include -->
+			<AdditionalIncludeDirectories>
+                %(AdditionalIncludeDirectories);
+                $(VeritasDir);
+                $(SourcesDir);
+            </AdditionalIncludeDirectories>
+
+			<!-- Define -->
+			<PreprocessorDefinitions>
+                %(PreprocessorDefinitions);
+                VERITAS_DIR="$(VeritasDir)";
+                VERITAS_CONFIG="$(Config)";
+            </PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+
+	<!-- Debug -->
+	<ItemDefinitionGroup Condition="'$(IsDebug)' == 'true'">
+		<ClCompile>
+			<PreprocessorDefinitions>
+                %(PreprocessorDefinitions);
+                VERITAS_DEBUG;
+            </PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+
+	<!-- Windows -->
+	<ItemDefinitionGroup Condition="'$(IsWin)' == 'true'">
+		<ClCompile>
+            <!-- Option -->
+            <AdditionalOptions>
+                %(AdditionalOptions)
+                /utf-8
+            </AdditionalOptions>
+
+            <!-- Define -->
+			<PreprocessorDefinitions>
+                %(PreprocessorDefinitions);
+                VERITAS_WIN;
+            </PreprocessorDefinitions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+</Project>
