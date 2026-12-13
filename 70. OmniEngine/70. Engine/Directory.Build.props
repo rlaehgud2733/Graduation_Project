@@ -23,6 +23,7 @@
 				$(TimeOutputsDir);
 				$(InputOutputsDir);
 				$(GraphicsOutputsDir);
+				$(FmodOutputsDir);
 			</AdditionalLibraryDirectories>
 
 
@@ -52,7 +53,8 @@
 			 $(PlatformDllPath);
 			 $(TimeDllPath);
 			 $(InputDllPath);
-			 $(GraphicsDllPath)"
+			 $(GraphicsDllPath);
+			 $(FmodDllPath)"
 			DestinationFiles=
 			"$(TargetDir)StringInterning.dll;
 			 $(TargetDir)SmartPtrs.dll;
@@ -60,7 +62,8 @@
 			 $(TargetDir)Platform.dll;
 			 $(TargetDir)Time.dll;
 			 $(TargetDir)Input.dll;
-			 $(TargetDir)Graphics.dll"
+			 $(TargetDir)Graphics.dll;
+			 $(TargetDir)fmod64.dll"
 			SkipUnchangedFiles="true" />
     </Target>
 </Project>

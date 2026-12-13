@@ -59,6 +59,11 @@
 		<GraphicsDir>$(ModulesDir)50. Graphics_/</GraphicsDir>
 		<GraphicsOutputsDir>$(GraphicsDir)$(OutputsDirLast)</GraphicsOutputsDir>
 		<GraphicsDllPath>$(GraphicsOutputsDir)Graphics.dll</GraphicsDllPath>
+
+		<!-- Fmod -->
+		<FmodDir>$(VeritasDir)70. OmniEngine/70. Engine/80. Externals/Fmods_/</FmodDir>
+		<FmodOutputsDir>$(FmodDir)</FmodOutputsDir>
+		<FmodDllPath>$(FmodOutputsDir)fmod64.dll</FmodDllPath>
 	</PropertyGroup>
 
     <!-- Debug -->
